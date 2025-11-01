@@ -5,7 +5,7 @@ import { title } from 'process';
 
 export default function Layout({ children }: LayoutProps<'/docs'>) {
   return (
-    <DocsLayout tree={{ name: '', children: [] }} {...baseOptions()} sidebar={{ enabled: true }} nav={{ title: "ESYT" }} >
+    <DocsLayout tree={{ name: '', children: [] }} {...baseOptions()} nav={{ title: "ESYT" }} >
       {children}
     </DocsLayout>
   );
