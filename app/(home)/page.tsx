@@ -24,10 +24,10 @@ export default function Home() {
               The Best Way To Start A React Project
             </p>
 
-            <div className="bg-[#101418] border border-fd-border rounded-lg p-4 mb-8 font-mono text-left overflow-x-auto">
+            <div className="bg-[#101418] text-[#e6edf3] border border-fd-border rounded-lg p-4 mb-8 font-mono text-left overflow-x-auto">
               <div className="flex items-center gap-2">
                 <span className="text-[#9ccbfb]">$</span>
-                <code className="text-fd-foreground">
+                <code>
                   bun create esyt@latest
                 </code>
               </div>
@@ -103,8 +103,8 @@ export default function Home() {
               Run non-interactively with Tailwind and dotenv, install deps, open
               VSCode, run dev:
             </p>
-            <div className="bg-[#101418] border border-fd-border rounded-lg p-4 mb-8 font-mono text-left overflow-x-auto">
-              <code className="text-fd-foreground text-sm md:text-base">
+            <div className="bg-[#101418] text-[#e6edf3] border border-fd-border rounded-lg p-4 mb-8 font-mono text-left overflow-x-auto">
+              <code className="text-sm md:text-base">
                 bun create esyt -- -vite -ts test-app --tailwindcss
                 --react-router --dotenv --axios -i -code -no-git -dev
               </code>
