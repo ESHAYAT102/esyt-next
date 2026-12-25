@@ -90,7 +90,7 @@ Unknown package tokens are installed as npm packages.
 
 ### Other Options
 
-- `--yes`, `-y` - Accept sensible defaults and skip prompts (non-interactive mode)
+- `--yes`, `-y`, `--no-interactive` - Accept sensible defaults and skip prompts (non-interactive mode)
 - `--dry-run`, `-d` - Print the shell commands without executing them
 - `-h`, `--help`, `help` - Print help text and exit
 - `-v`, `--version`, `version` - Print version and exit
@@ -114,7 +114,7 @@ bun create esyt@latest -- -next -ts my-next-app --tailwindcss
 Create a Vite project with JavaScript, TailwindCSS, React Router, dotenv, and Axios. Automatically install dependencies, open in VSCode, and start the dev server:
 
 ```bash
-bun create esyt@latest -- -vite -js my-app --tailwindcss --react-router --dotenv --axios -i -code -dev
+bun create esyt@latest -- -vite -js my-app --tailwindcss --react-router --dotenv --axios -i -code -no-git -dev
 ```
 
 ### Non-Interactive with Custom Packages
